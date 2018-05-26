@@ -7,3 +7,5 @@
 [5. etapi kodutöö](https://github.com/indrekpu/fake-emails/wiki/5.-etapp)
 
 [6. etapi kodutöö](https://github.com/indrekpu/fake-emails/wiki/6.-etapp-(t%C3%A4htaeg-13.05.2018))
+
+[7. etapi kodutöö](https://github.com/indrekpu/fake-emails/wiki/7.-etapp-(t%C3%A4htaeg-27.05.2018))
